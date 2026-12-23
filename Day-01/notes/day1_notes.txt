@@ -1,0 +1,15 @@
+DAY 1 - ROBOTICS LEARNING
+
+1. Robotics Fundamentals
+2. Linux Commands
+3. Linux Filesystem
+4. File Permissions
+
+Permissions:
+r = Read
+w = Write
+x = Execute
+
+chmod 755 = rwx r-x r-x
+chmod 600 = rw-------
+chmod 644 = rw-r--r--

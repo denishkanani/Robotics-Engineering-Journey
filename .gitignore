@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.DS_Store
+
+# Ignore virtual environments at any level
+**/.venv/
