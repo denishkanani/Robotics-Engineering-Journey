@@ -19,3 +19,9 @@ venv/
 
 # Ignore virtual environments at any level
 **/.venv/
+
+# YOLO model weights
+*.pt
+
+# Generated YOLO runs
+/runs/
