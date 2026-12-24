@@ -147,3 +147,73 @@ Run the Python programs:
 `python robot_perception_day2.py`
 
 Note: YOLO model weights are downloaded automatically when required.
+
+
+## Day 03 - Robot Decision Making and Control
+
+### Topics Covered
+
+1. Robotics Architecture - Five Core Functionalities
+2. Python Decision Making with if, elif and else
+3. Logical Operators - AND, OR and NOT
+4. Obstacle Avoidance Logic
+5. Finite State Machine (FSM)
+6. Robot States and State Transitions
+7. Differential Drive Robot Control
+8. Linear Velocity and Angular Velocity
+9. Open-loop and Closed-loop Control
+10. Encoder Feedback and Position Error
+11. Proportional Controller (P Controller)
+12. Autonomous Obstacle Avoiding Robot Simulation
+
+### Python Projects
+
+| File | Description |
+|---|---|
+| decision_logic_day3.py | Basic Robot Decision Logic |
+| decision_logic_advanced_day3.py | Multiple Condition Decision Logic |
+| obstacle_avoidance_day3.py | Front, Left and Right Obstacle Avoidance |
+| robot_fsm_day3.py | Finite State Machine Simulation |
+| motor_control_day3.py | Differential Drive Motor Control |
+| open_closed_loop_day3.py | Open-loop and Closed-loop Control |
+| p_controller_day3.py | Proportional Controller Simulation |
+| autonomous_robot_day3.py | Autonomous Robot Mini Project |
+
+### Mini Project Results
+
+- Target Distance: 100 cm
+- Final Simulated Position: 98.03 cm
+- Final Error: 1.97 cm
+- Stop Tolerance: 2 cm
+- Final Robot State: STOP
+
+### Run Day 03 Projects
+
+Activate the Python environment:
+
+`source Day-01/.venv/bin/activate`
+
+Go to the Day-03 directory:
+
+`cd Day-03`
+
+Run the programs:
+
+`python decision_logic_day3.py`
+
+`python decision_logic_advanced_day3.py`
+
+`python obstacle_avoidance_day3.py`
+
+`python robot_fsm_day3.py`
+
+`python motor_control_day3.py`
+
+`python open_closed_loop_day3.py`
+
+`python p_controller_day3.py`
+
+`python autonomous_robot_day3.py`
+
+Note: Day 03 projects use Python standard library only.
+All robot sensors and motor movements are simulated.
