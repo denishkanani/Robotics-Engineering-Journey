@@ -217,3 +217,70 @@ Run the programs:
 
 Note: Day 03 projects use Python standard library only.
 All robot sensors and motor movements are simulated.
+
+## Day 04 - Robot Kinematics and Odometry
+
+### Topics Covered
+
+1. Coordinate Systems - World Frame and Robot Frame
+2. Robot Pose - X, Y and Theta
+3. Robot 2D Movement and Position Updates
+4. Differential Drive Kinematics
+5. Wheel RPM, Linear Speed and Distance
+6. Wheel Encoder and Tick-to-Distance Conversion
+7. Robot Odometry and Pose Estimation
+8. Midpoint Integration
+9. Differential Drive Robot Kinematics Mini Project
+
+### Python Projects
+
+| File | Description |
+|---|---|
+| coordinate_system_day4.py | World and Robot Coordinate Systems |
+| robot_pose_day4.py | Robot Position and Orientation |
+| robot_2d_movement_day4.py | 2D Robot Movement Simulation |
+| differential_drive_kinematics_day4.py | Differential Drive Kinematics |
+| wheel_rpm_day4.py | Wheel RPM, Speed and Distance |
+| odometry_day4.py | Encoder-Based Robot Odometry |
+| kinematics_mini_project_day4.py | Complete Differential Drive Robot Simulator |
+
+### Mini Project Results
+
+**Odometry Simulation**
+- Final X Position: 0.7629 m
+- Final Y Position: 0.1361 m
+- Final Heading: 22.5 degrees
+
+**Differential Drive Kinematics Simulator**
+- Movement Scenarios: Straight, Turn Left, Turn Right, Rotate Left and Move Backward
+- Final X Position: 2.0444 m
+- Final Y Position: -0.2489 m
+- Final Heading: 90 degrees
+
+### Run Day 04 Projects
+
+Activate the Python environment from the project root:
+
+`source Day-01/.venv/bin/activate`
+
+Go to the Day-04 directory:
+
+`cd Day-04`
+
+Run the programs:
+
+`python coordinate_system_day4.py`
+
+`python robot_pose_day4.py`
+
+`python robot_2d_movement_day4.py`
+
+`python differential_drive_kinematics_day4.py`
+
+`python wheel_rpm_day4.py`
+
+`python odometry_day4.py`
+
+`python kinematics_mini_project_day4.py`
+
+Note: All Day 04 robot movements, wheel rotations and encoder readings are simulated. No physical robot hardware is controlled.
