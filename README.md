@@ -1,5 +1,34 @@
 # Robotics Engineering Journey
 
+A practical, day-by-day learning repository documenting my journey towards AI Robotics Engineering, with a strong foundation in Python, AI/ML, computer vision, sensing, and robot control.
+
+**Career direction:** AI/ML Engineering · Deep Learning · Robotics · Python
+
+## What This Repository Demonstrates
+
+- Python-based robotics and sensor simulations
+- Sensor noise, calibration, filtering, and sensor fusion
+- Computer vision practice using OpenCV
+- Object detection and tracking exercises
+- Finite-state-machine decision logic and obstacle avoidance
+- Differential-drive motion, wheel encoders, and odometry
+- Linux / Ubuntu command-line and Git-based project workflow
+
+## Learning Log
+
+| Study Day | Main Focus | Repository Folder |
+|---|---|---|
+| Day 01 | Robotics fundamentals, Linux, sensing, filtering, sensor fusion, Kalman filter | [Day-01](./Day-01) |
+| Day 02 | Computer vision, image processing, object tracking, YOLO practice | [Day-02](./Day-02) |
+| Day 03 | Robot decision-making, FSM, obstacle avoidance, control | [Day-03](./Day-03) |
+| Day 04 | Coordinate frames, differential-drive kinematics, encoders, odometry | [Day-04](./Day-04) |
+
+## Scope
+
+This is an educational learning project. Robot movement, sensor readings, and hardware behaviours in the exercises are simulated unless a section explicitly says otherwise. The repository does not claim to control a physical robot.
+
+---
+
 My practical learning journey towards becoming
 an AI Robotics Engineer.
 
