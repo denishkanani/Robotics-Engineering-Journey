@@ -539,3 +539,44 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 **Total Core Study Days Completed: 7 / 180**
 
 **Core Study Days Remaining: 173**
+
+## Day 08 – Trigonometry for Robotics
+
+**Topics:**
+- Degrees and radians
+- Right-angle triangle and Pythagoras
+- Sin, Cos and Tan
+- X/Y movement components
+- atan2() and direction
+- Robot heading and movement
+- Target navigation
+- Autonomous robot direction simulator
+
+**Practical files:**
+- angle_conversion_day8.py
+- right_triangle_day8.py
+- trigonometry_day8.py
+- robot_xy_components_day8.py
+- atan2_direction_day8.py
+- robot_heading_day8.py
+- robot_direction_simulator_day8.py
+
+**Verified results:**
+- Main simulator: X=9.414 m, Y=5.414 m
+- Heading=45 degrees
+- Total distance=14 m
+- Displacement=10.860 m
+- Challenge: X=12 m, Y=6 m
+- Challenge heading=0 degrees
+- Final test=10/10
+- Part 7 MCQ=5/5
+
+**Run commands:**
+- source Day-01/.venv/bin/activate
+- cd Day-08
+- python robot_direction_simulator_day8.py
+
+**Learning Log:**
+- Day 08: Completed
+- Progress: 8/210 days
+- Remaining: 202 days
