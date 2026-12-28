@@ -580,3 +580,27 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 - Day 08: Completed
 - Progress: 8/210 days
 - Remaining: 202 days
+
+<!-- CURRENT_COURSE_PROGRESS_START -->
+## Current Course Progress
+
+| Status | Progress |
+|---|---|
+| Completed Days | Day 1 to Day 8 |
+| Total Roadmap | 210 Days |
+| Completed | 8 Days |
+| Remaining | 202 Days |
+| Current Day | Day 9 |
+
+**Learning Log:**
+- Day 01: Completed
+- Day 02: Completed
+- Day 03: Completed
+- Day 04: Completed
+- Day 05: Completed
+- Day 06: Completed
+- Day 07: Completed
+- Day 08: Completed and pushed to GitHub
+
+**Next: Day 09 – Probability and Statistics for Robotics**
+<!-- CURRENT_COURSE_PROGRESS_END -->
