@@ -16,12 +16,15 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 
 ## Learning Log
 
-| Study Day | Main Focus | Repository Folder |
-|---|---|---|
-| Day 01 | Robotics fundamentals, Linux, sensing, filtering, sensor fusion, Kalman filter | [Day-01](./Day-01) |
-| Day 02 | Computer vision, image processing, object tracking, YOLO practice | [Day-02](./Day-02) |
-| Day 03 | Robot decision-making, FSM, obstacle avoidance, control | [Day-03](./Day-03) |
-| Day 04 | Coordinate frames, differential-drive kinematics, encoders, odometry | [Day-04](./Day-04) |
+| **Study Day** | **Main Focus** | **Repository Folder** |
+| ------------- | -------------- | --------------------- |
+| Day 01 | Robotics fundamentals, Linux, sensing, filtering, sensor fusion, Kalman filter | [Day-01](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-01) |
+| Day 02 | Computer vision, image processing, object tracking, YOLO practice | [Day-02](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-02) |
+| Day 03 | Robot decision-making, FSM, obstacle avoidance, control | [Day-03](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-03) |
+| Day 04 | Coordinate frames, differential-drive kinematics, encoders, odometry | [Day-04](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-04) |
+| Day 05 | Robotics mathematics, vectors, vector addition, magnitude, direction, robot vector motion | [Day-05](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-05) |
+| Day 06 | Robotics mathematics, matrices, matrix operations, rotation matrices, coordinate transformations | [Day-06](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-06) |
+| Day 07 | 3D coordinate systems, 3D vectors, translation, Roll-Pitch-Yaw rotations, combined rotations, 4x4 homogeneous transformations | [Day-07](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-07) |
 
 ## Scope
 
@@ -443,6 +446,84 @@ Run:
 
 Note: All robot positions and coordinate transformations are simulated using Python.
 
+## Day 07 - 3D Mathematics and Homogeneous Transformations
+
+### Topics Covered
+
+1. 3D Coordinate Systems and Robot Frames
+2. 3D Vectors and Direction
+3. 3D Vector Magnitude
+4. 3D Translation
+5. 3D Rotation - Roll (X), Pitch (Y), Yaw (Z)
+6. Combined 3D Rotations and Rotation Order
+7. 4x4 Homogeneous Transformation Matrix
+8. Combining Rotation and Translation
+
+### Python Projects
+
+| File | Description |
+|---|---|
+| coordinate_system_3d_day7.py | 3D Coordinate Systems |
+| vectors_3d_day7.py | 3D Vectors |
+| vector_magnitude_3d_day7.py | 3D Vector Magnitude |
+| translation_3d_day7.py | 3D Translation |
+| rotation_3d_day7.py | X, Y and Z Axis Rotations |
+| combined_rotation_day7.py | Combined 3D Rotations |
+| homogeneous_translation_day7.py | 4x4 Homogeneous Translation |
+| homogeneous_transform_3d_day7.py | Combined Rotation and Translation |
+
+### Practical Results
+
+- Magnitude of vector (4, 4, 7): 9 units
+- Sequential 90-degree X, Y and Z rotations of (1, 2, 3): (3, 2, -1)
+- Combined rotation challenge result: (3, 1, 2)
+- Homogeneous translation: (1, 2, 3) -> (3, 5, 4)
+- Z-axis 90-degree rotation with translation: (1, 0, 0) -> (2, 4, 1)
+- Rotation and translation challenge: (1, 1, 2) -> (0, 3, 5)
+
+### Important Formulas
+
+- 3D Vector Magnitude: sqrt(x^2 + y^2 + z^2)
+- Translation: P_new = P_old + t
+- X then Y then Z rotation (column-vector convention): R = Rz * Ry * Rx
+- Homogeneous Coordinates: P = [x, y, z, 1]
+- Homogeneous Transformation: P_new = T * P
+
+### Run Day 07 Projects
+
+Activate the Python environment from the repository root:
+
+`source Day-01/.venv/bin/activate`
+
+Go to the Day-07 directory:
+
+`cd Day-07`
+
+Run the programs:
+
+`python coordinate_system_3d_day7.py`
+
+`python vectors_3d_day7.py`
+
+`python vector_magnitude_3d_day7.py`
+
+`python translation_3d_day7.py`
+
+`python rotation_3d_day7.py`
+
+`python combined_rotation_day7.py`
+
+`python homogeneous_translation_day7.py`
+
+`python homogeneous_transform_3d_day7.py`
+
+### Final Test
+
+- Day 07 Final Test: 10/10
+
+Note: All Day 07 transformations and robot movements are mathematical simulations using Python. No physical robot hardware is controlled.
+
+
 ## Learning Log - Course Progress
 
 | Day | Learning Topics | Status |
@@ -453,6 +534,8 @@ Note: All robot positions and coordinate transformations are simulated using Pyt
 | Day 04 | Kinematics and Odometry | Completed |
 | Day 05 | Robotics Mathematics - Vectors | Completed |
 | Day 06 | Matrices and Coordinate Transformations | Completed |
+| Day 07 | 3D Mathematics and Homogeneous Transformations | Completed |
 
-Total Core Study Days Completed: 6 / 180
-Core Study Days Remaining: 174
+**Total Core Study Days Completed: 7 / 180**
+
+**Core Study Days Remaining: 173**
