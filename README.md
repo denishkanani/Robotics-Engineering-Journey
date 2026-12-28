@@ -313,3 +313,62 @@ Run the programs:
 `python kinematics_mini_project_day4.py`
 
 Note: All Day 04 robot movements, wheel rotations and encoder readings are simulated. No physical robot hardware is controlled.
+
+## Day 05 - Robotics Mathematics: Vectors
+
+### Topics Covered
+
+1. Scalars vs Vectors
+2. Position, Distance and Displacement
+3. Vector Components - X and Y
+4. Vector Addition and Subtraction
+5. Vector Magnitude and Direction
+6. Degrees and Radians Conversion
+7. Robot Vector Motion Simulation
+8. Robot Position Updates using Vector Addition
+
+### Python Projects
+
+| File | Description |
+|---|---|
+| vectors_intro_day5.py | Introduction to Scalars and Vectors |
+| position_distance_day5.py | Robot Position, Distance and Displacement |
+| vector_components_day5.py | Vector X and Y Components |
+| vector_addition_day5.py | Vector Addition and Subtraction |
+| vector_magnitude_direction_day5.py | Vector Magnitude and Direction |
+| vector_motion_project_day5.py | Complete Robot Vector Motion Simulator |
+
+### Mini Project Results
+
+- Initial Position: (1, 2)
+- Final Position: (1, 6)
+- Total Distance: 9.00 m
+- Displacement: (0, 4)
+- Displacement Magnitude: 4.00 m
+- Displacement Direction: 90 degrees (North)
+
+### Run Day 05 Projects
+
+Activate the Python environment:
+
+`source Day-01/.venv/bin/activate`
+
+Go to the Day-05 directory:
+
+`cd Day-05`
+
+Run the programs:
+
+`python vectors_intro_day5.py`
+
+`python position_distance_day5.py`
+
+`python vector_components_day5.py`
+
+`python vector_addition_day5.py`
+
+`python vector_magnitude_direction_day5.py`
+
+`python vector_motion_project_day5.py`
+
+Note: All robot movements are simulated using Python vector mathematics. No physical robot hardware is controlled.
