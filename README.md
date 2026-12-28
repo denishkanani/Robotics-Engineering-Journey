@@ -372,3 +372,87 @@ Run the programs:
 `python vector_motion_project_day5.py`
 
 Note: All robot movements are simulated using Python vector mathematics. No physical robot hardware is controlled.
+
+## Day 06 - Robotics Mathematics: Matrices and Coordinate Transformations
+
+### Topics Covered
+
+1. Matrix Fundamentals - Rows, Columns and Elements
+2. Matrix Addition and Subtraction
+3. Matrix Multiplication
+4. Identity Matrix and Inverse Matrix
+5. Determinant of a 2x2 Matrix
+6. 2D Rotation Matrix
+7. World Frame and Robot Frame
+8. Homogeneous Coordinates
+9. Coordinate Transformation and Inverse Transformation
+10. Robot Coordinate Transformation Mini Project
+
+### Python Projects
+
+| File | Description |
+|---|---|
+| matrix_fundamentals_day6.py | Matrix Fundamentals |
+| matrix_add_subtract_day6.py | Matrix Addition and Subtraction |
+| matrix_multiplication_day6.py | Matrix Multiplication |
+| identity_inverse_day6.py | Identity and Inverse Matrix |
+| rotation_matrix_day6.py | 2D Rotation Simulation |
+| coordinate_transform_day6.py | Robot Coordinate Transformation |
+| robot_transformation_project_day6.py | Complete Robot Transformation Project |
+
+### Mini Project Results
+
+Robot World Position: (2, 1)
+Robot Heading: 90 degrees
+
+| Object | Robot Frame | World Frame |
+|---|---|---|
+| Front Object | (3, 0) | (2, 4) |
+| Left Object | (0, 2) | (0, 1) |
+| Rear Object | (-1, 0) | (2, 0) |
+
+- Inverse Transformation recovered all original coordinates.
+- T multiplied by T-inverse produced the Identity Matrix.
+- Final Test Score: 5/5
+
+### Run Day 06 Projects
+
+Activate the Python environment:
+
+`source Day-01/.venv/bin/activate`
+
+Go to the Day-06 directory:
+
+`cd Day-06`
+
+Run:
+
+`python matrix_fundamentals_day6.py`
+
+`python matrix_add_subtract_day6.py`
+
+`python matrix_multiplication_day6.py`
+
+`python identity_inverse_day6.py`
+
+`python rotation_matrix_day6.py`
+
+`python coordinate_transform_day6.py`
+
+`python robot_transformation_project_day6.py`
+
+Note: All robot positions and coordinate transformations are simulated using Python.
+
+## Learning Log - Course Progress
+
+| Day | Learning Topics | Status |
+|---|---|---|
+| Day 01 | Robotics Fundamentals and Sensors | Completed |
+| Day 02 | Computer Vision and AI Perception | Completed |
+| Day 03 | Robot Decision Making and Control | Completed |
+| Day 04 | Kinematics and Odometry | Completed |
+| Day 05 | Robotics Mathematics - Vectors | Completed |
+| Day 06 | Matrices and Coordinate Transformations | Completed |
+
+Total Core Study Days Completed: 6 / 180
+Core Study Days Remaining: 174
