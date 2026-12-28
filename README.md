@@ -25,6 +25,8 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 05 | Robotics mathematics, vectors, vector addition, magnitude, direction, robot vector motion | [Day-05](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-05) |
 | Day 06 | Robotics mathematics, matrices, matrix operations, rotation matrices, coordinate transformations | [Day-06](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-06) |
 | Day 07 | 3D coordinate systems, 3D vectors, translation, Roll-Pitch-Yaw rotations, combined rotations, 4x4 homogeneous transformations | [Day-07](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-07) |
+| Day 08 | Trigonometry for robotics: degrees/radians, right triangles, sin/cos/tan, atan2, heading and direction | [Day-08](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-08) |
+| Day 09 | Trigonometry for robot motion: bearing, projection, triangle solving, angular wraparound; heading and travel distance to x-y displacement | Day-09 (In Progress) |
 
 ## Scope
 
@@ -535,10 +537,12 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 | Day 05 | Robotics Mathematics - Vectors | Completed |
 | Day 06 | Matrices and Coordinate Transformations | Completed |
 | Day 07 | 3D Mathematics and Homogeneous Transformations | Completed |
+| Day 08 | Trigonometry for Robotics | Completed |
+| Day 09 | Trigonometry for Robot Motion | In Progress |
 
-**Total Core Study Days Completed: 7 / 180**
+**Total Core Study Days Completed: 8 / 180**
 
-**Core Study Days Remaining: 173**
+**Core Study Days Remaining: 172**
 
 ## Day 08 – Trigonometry for Robotics
 
@@ -578,8 +582,21 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 
 **Learning Log:**
 - Day 08: Completed
-- Progress: 8/210 days
+- Day 09: Trigonometry for Robot Motion — In Progress
+- Progress: 8/210 days completed
 - Remaining: 202 days
+
+## Day 09 - Trigonometry for Robot Motion
+
+**Status:** In Progress (not yet completed)
+
+**Topics planned from the master roadmap:**
+1. Bearing and robot direction
+2. Projection of travel distance onto X and Y axes
+3. Solving right-triangle relationships for robot motion
+4. Angular wraparound and heading normalization
+
+**Practical objective:** Convert a robot's heading and travel distance into X-Y displacement.
 
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
@@ -601,6 +618,7 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 - Day 06: Completed
 - Day 07: Completed
 - Day 08: Completed and pushed to GitHub
+- Day 09: Trigonometry for Robot Motion (In Progress)
 
-**Next: Day 09 – Probability and Statistics for Robotics**
+**Current: Day 09 – Trigonometry for Robot Motion (In Progress)**
 <!-- CURRENT_COURSE_PROGRESS_END -->
