@@ -26,7 +26,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 06 | Robotics mathematics, matrices, matrix operations, rotation matrices, coordinate transformations | [Day-06](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-06) |
 | Day 07 | 3D coordinate systems, 3D vectors, translation, Roll-Pitch-Yaw rotations, combined rotations, 4x4 homogeneous transformations | [Day-07](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-07) |
 | Day 08 | Trigonometry for robotics: degrees/radians, right triangles, sin/cos/tan, atan2, heading and direction | [Day-08](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-08) |
-| Day 09 | Trigonometry for robot motion: bearing, projection, triangle solving, angular wraparound; heading and travel distance to x-y displacement | Day-09 (In Progress) |
+| Day 09 | Trigonometry for robot motion: bearing, projection, triangle solving, angular wraparound; heading and travel distance to x-y displacement | [Day-09](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-09) |
 
 ## Scope
 
@@ -538,11 +538,11 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 | Day 06 | Matrices and Coordinate Transformations | Completed |
 | Day 07 | 3D Mathematics and Homogeneous Transformations | Completed |
 | Day 08 | Trigonometry for Robotics | Completed |
-| Day 09 | Trigonometry for Robot Motion | In Progress |
+| Day 09 | Trigonometry for Robot Motion | Completed |
 
-**Total Core Study Days Completed: 8 / 180**
+**Total Core Study Days Completed: 9 / 180**
 
-**Core Study Days Remaining: 172**
+**Core Study Days Remaining: 171**
 
 ## Day 08 – Trigonometry for Robotics
 
@@ -582,32 +582,85 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 
 **Learning Log:**
 - Day 08: Completed
-- Day 09: Trigonometry for Robot Motion — In Progress
-- Progress: 8/210 days completed
-- Remaining: 202 days
+- Day 09: Trigonometry for Robot Motion — Completed
+- Progress: 9/210 days completed
+- Remaining: 201 days
+
 
 ## Day 09 - Trigonometry for Robot Motion
 
-**Status:** In Progress (not yet completed)
+**Status: Completed**
 
-**Topics planned from the master roadmap:**
-1. Bearing and robot direction
-2. Projection of travel distance onto X and Y axes
-3. Solving right-triangle relationships for robot motion
-4. Angular wraparound and heading normalization
+### Topics Covered
+1. Bearing and Robot Direction
+2. Projection of Travel Distance into X-Y Components
+3. Right-Triangle Solving
+4. Angular Wraparound and Heading Normalization
+5. Multiple Movement Commands and Final Robot Pose
+6. Target Bearing and Relative Direction
+7. Complete Robot Motion Calculator
 
-**Practical objective:** Convert a robot's heading and travel distance into X-Y displacement.
+### Python Projects
+
+| File | Description |
+|---|---|
+| bearing_intro_day9.py | Robot Bearing and Target Direction |
+| projection_day9.py | Travel Distance X-Y Projection |
+| triangle_solving_day9.py | Triangle Distance and Angle Solver |
+| angular_wraparound_day9.py | Heading Normalization and Shortest Turn |
+| multiple_movement_day9.py | Multiple Movement Robot Simulator |
+| target_navigation_day9.py | Target Bearing and Relative Navigation |
+| robot_motion_calculator_day9.py | Compass Bearing to X-Y Motion Calculator |
+
+### Important Formulas
+
+- Compass Bearing: X = d sin(B), Y = d cos(B)
+- Mathematical Heading: X = d cos(theta), Y = d sin(theta)
+- Distance: sqrt(X^2 + Y^2)
+- Compass Bearing = (90 - Mathematical Heading) modulo 360
+- Heading Normalization = (Heading + Turn) modulo 360
+- Shortest Heading Error = ((Target - Current + 180) modulo 360) - 180
+
+### Verified Practical Results
+
+- Bearing example: Distance 6.403 m, Math Direction 38.660 degrees, Compass Bearing 51.340 degrees.
+- Projection: 10 m at 30 degrees gives X=8.660 m, Y=5.000 m.
+- Projection challenge: 12 m at 120 degrees gives X=-6.000 m, Y=10.392 m.
+- Triangle: X=6 m, Y=8 m gives Distance 10 m and Heading 53.130 degrees.
+- Triangle challenge: X=5 m, Y=12 m gives Distance 13 m and Heading 67.380 degrees.
+- Angular wraparound: 370 degrees becomes 10 degrees; -45 degrees becomes 315 degrees.
+- Multiple movement original: X=8 m, Y=4 m, Total Distance 12 m, Displacement 8.944 m.
+- Multiple movement challenge: X=0 m, Y=6 m, Total Distance 12 m, Displacement 6 m.
+- Target navigation: Target Distance 6.403 m, Heading Error +48.660 degrees.
+- Motion calculator original: X=4.330 m, Y=2.500 m, Total Distance 19 m, Displacement 5 m.
+- Motion calculator challenge: X=5.657 m, Y=5.657 m, Total Distance 28 m, Displacement 8 m.
+
+### Assessment
+- Part 6 MCQ: 5/5
+- Part 7 MCQ: 4/5
+- Final Test: 8/10
+
+### Run Day 09
+
+`source Day-01/.venv/bin/activate`
+
+`cd Day-09`
+
+`python robot_motion_calculator_day9.py`
+
+Note: All Day 09 robot movements are mathematical simulations. No physical robot hardware is controlled.
+
 
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Status | Progress |
 |---|---|
-| Completed Days | Day 1 to Day 8 |
+| Completed Days | Day 1 to Day 9 |
 | Total Roadmap | 210 Days |
-| Completed | 8 Days |
-| Remaining | 202 Days |
-| Current Day | Day 9 |
+| Completed | 9 Days |
+| Remaining | 201 Days |
+| Current Day | Day 10 |
 
 **Learning Log:**
 - Day 01: Completed
@@ -617,8 +670,8 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 - Day 05: Completed
 - Day 06: Completed
 - Day 07: Completed
-- Day 08: Completed and pushed to GitHub
-- Day 09: Trigonometry for Robot Motion (In Progress)
+- Day 08: Completed
+- Day 09: Trigonometry for Robot Motion – Completed and pushed to GitHub
 
-**Current: Day 09 – Trigonometry for Robot Motion (In Progress)**
+**Next: Day 10 – Coordinate Geometry**
 <!-- CURRENT_COURSE_PROGRESS_END -->
