@@ -27,6 +27,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 07 | 3D coordinate systems, 3D vectors, translation, Roll-Pitch-Yaw rotations, combined rotations, 4x4 homogeneous transformations | [Day-07](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-07) |
 | Day 08 | Trigonometry for robotics: degrees/radians, right triangles, sin/cos/tan, atan2, heading and direction | [Day-08](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-08) |
 | Day 09 | Trigonometry for robot motion: bearing, projection, triangle solving, angular wraparound; heading and travel distance to x-y displacement | [Day-09](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-09) |
+| Day 10 | Coordinate geometry: 2D/3D points, distance, midpoint, slope, lines, planes and robot-to-target geometry | [Day-10](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-10) |
 
 ## Scope
 
@@ -539,10 +540,11 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 | Day 07 | 3D Mathematics and Homogeneous Transformations | Completed |
 | Day 08 | Trigonometry for Robotics | Completed |
 | Day 09 | Trigonometry for Robot Motion | Completed |
+| Day 10 | Coordinate Geometry | Completed |
 
-**Total Core Study Days Completed: 9 / 180**
+**Total Core Study Days Completed: 10 / 180**
 
-**Core Study Days Remaining: 171**
+**Core Study Days Remaining: 170**
 
 ## Day 08 – Trigonometry for Robotics
 
@@ -583,8 +585,9 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 **Learning Log:**
 - Day 08: Completed
 - Day 09: Trigonometry for Robot Motion — Completed
-- Progress: 9/210 days completed
-- Remaining: 201 days
+- Day 10: Coordinate Geometry — Completed
+- Progress: 10/210 days completed
+- Remaining: 200 days
 
 
 ## Day 09 - Trigonometry for Robot Motion
@@ -651,16 +654,77 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 Note: All Day 09 robot movements are mathematical simulations. No physical robot hardware is controlled.
 
 
+
+## Day 10 - Coordinate Geometry
+
+**Status: Completed**
+
+### Topics Covered
+1. 2D and 3D Coordinate Points
+2. 2D Distance Between Two Points
+3. 3D Distance Between Two Points
+4. Midpoint and Waypoint Calculation
+5. Slope and Line Direction
+6. 2D Lines and 3D Planes
+7. Robot-to-Target Geometry Calculator
+
+### Python Projects
+| File | Description |
+|---|---|
+| coordinate_points_day10.py | Represent 2D and 3D Coordinates |
+| distance_2d_day10.py | Calculate Horizontal Distance |
+| distance_3d_day10.py | Calculate Full 3D Distance |
+| midpoint_day10.py | Calculate Midpoint Waypoints |
+| slope_day10.py | Calculate Slope and Line Direction |
+| lines_planes_day10.py | 2D Line and 3D Plane Checks |
+| robot_geometry_calculator_day10.py | Complete Robot-to-Target Geometry Calculator |
+
+### Verified Practical Results
+- 2D distance: (2, 3) to (7, 7) = 6.403; challenge (1, 2) to (4, 6) = 5.000.
+- 3D distance: (2, 3, 5) to (7, 7, 10) = 8.124; challenge (1, 2, 3) to (4, 6, 8) = 7.071.
+- 2D midpoint: (2, 3) and (8, 7) = (5, 5).
+- 3D midpoint: (2, 3, 5) and (8, 7, 9) = (5, 5, 7).
+- Challenge midpoint: 2D (2.5, 4); 3D (2.5, 4, 5.5).
+- Slope examples: positive 0.667, negative -1, and vertical line = Undefined.
+- 2D line example: -4x + 6y - 10 = 0; tested points on and off the line.
+- 3D plane checks: Ground z = 0; Wall x = 5.
+
+**Robot-to-Target Geometry Calculator**
+- Original: Robot (2, 3, 1), Target (7, 7, 4).
+- 2D distance = 6.403; 3D distance = 7.071.
+- Mathematical direction = 38.66 degrees; Compass bearing = 51.34 degrees.
+- Midpoint = (4.5, 5, 2.5); Slope = 0.8.
+- Challenge: Robot (1, 2, 0), Target (4, 6, 3).
+- 2D distance = 5.000; 3D distance = 5.831.
+- Mathematical direction = 53.13 degrees; Compass bearing = 36.87 degrees.
+- Midpoint = (2.5, 4, 1.5); Slope = 1.333.
+
+### Assessment
+- Part 5 MCQ: 4/5
+- Part 6 MCQ: 5/5
+- Part 7 MCQ: 5/5
+- Final Test: 9/10
+
+### Run Day 10
+
+`source Day-01/.venv/bin/activate`
+
+`cd Day-10`
+
+`python robot_geometry_calculator_day10.py`
+
+Note: All Day 10 coordinate, distance, line, plane and robot navigation exercises are mathematical simulations. No physical robot hardware is controlled.
+
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Status | Progress |
 |---|---|
-| Completed Days | Day 1 to Day 9 |
+| Completed Days | Day 1 to Day 10 |
 | Total Roadmap | 210 Days |
-| Completed | 9 Days |
-| Remaining | 201 Days |
-| Current Day | Day 10 |
+| Completed | 10 Days |
+| Remaining | 200 Days |
+| Current Day | Day 11 |
 
 **Learning Log:**
 - Day 01: Completed
@@ -672,6 +736,7 @@ Note: All Day 09 robot movements are mathematical simulations. No physical robot
 - Day 07: Completed
 - Day 08: Completed
 - Day 09: Trigonometry for Robot Motion – Completed and pushed to GitHub
+- Day 10: Coordinate Geometry – Completed
 
-**Next: Day 10 – Coordinate Geometry**
+**Next: Day 11 – Vectors and Vector Operations**
 <!-- CURRENT_COURSE_PROGRESS_END -->
