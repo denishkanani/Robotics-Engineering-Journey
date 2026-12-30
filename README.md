@@ -724,7 +724,7 @@ Note: All Day 10 coordinate, distance, line, plane and robot navigation exercise
 | Total Roadmap | 210 Days |
 | Completed | 10 Days |
 | Remaining | 200 Days |
-| Current Day | Day 11 |
+| Current Day | Day 12 |
 
 **Learning Log:**
 - Day 01: Completed
@@ -738,5 +738,20 @@ Note: All Day 10 coordinate, distance, line, plane and robot navigation exercise
 - Day 09: Trigonometry for Robot Motion – Completed and pushed to GitHub
 - Day 10: Coordinate Geometry – Completed
 
-**Next: Day 11 – Vectors and Vector Operations**
+**Next: Day 12 – Vector Applications**
 <!-- CURRENT_COURSE_PROGRESS_END -->
+
+<!-- DAY11_PROGRESS_START -->
+## Day 11 — Vectors and Vector Operations
+
+**Status:** Completed — all seven practical scripts passed their checks.
+
+**Topics:** Components, magnitude, addition, subtraction, dot product,
+cross product, robot velocity, force, acceleration and torque.
+
+**Practical folder:** `Day-11/`
+
+**Revision test:** 9/10.
+
+**Next:** Day 12 — Vector Applications.
+<!-- DAY11_PROGRESS_END -->
