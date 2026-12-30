@@ -37,9 +37,6 @@ This is an educational learning project. Robot movement, sensor readings, and ha
 
 ---
 
-My practical learning journey towards becoming
-an AI Robotics Engineer.
-
 ## Learning Goals
 
 - Robotics Fundamentals
@@ -96,8 +93,6 @@ Run the programs from Day-01:
 `python sensor_advanced.py`
 `python sensor_fusion.py`
 `python kalman_filter.py`
-
-
 
 
 ## Day 02 - Computer Vision and AI Perception
@@ -529,27 +524,6 @@ Run the programs:
 Note: All Day 07 transformations and robot movements are mathematical simulations using Python. No physical robot hardware is controlled.
 
 
-## Learning Log - Course Progress
-
-| Day | Learning Topics | Status |
-|---|---|---|
-| Day 01 | Robotics Fundamentals and Sensors | Completed |
-| Day 02 | Computer Vision and AI Perception | Completed |
-| Day 03 | Robot Decision Making and Control | Completed |
-| Day 04 | Kinematics and Odometry | Completed |
-| Day 05 | Robotics Mathematics - Vectors | Completed |
-| Day 06 | Matrices and Coordinate Transformations | Completed |
-| Day 07 | 3D Mathematics and Homogeneous Transformations | Completed |
-| Day 08 | Trigonometry for Robotics | Completed |
-| Day 09 | Trigonometry for Robot Motion | Completed |
-| Day 10 | Coordinate Geometry | Completed |
-| Day 11 | Vectors and Vector Operations | Completed |
-| Day 12 | Vector Applications | Completed |
-
-**Total Core Study Days Completed: 12 / 180**
-
-**Core Study Days Remaining: 168**
-
 ## Day 08 – Trigonometry for Robotics
 
 **Topics:**
@@ -585,15 +559,6 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 - source Day-01/.venv/bin/activate
 - cd Day-08
 - python robot_direction_simulator_day8.py
-
-**Learning Log:**
-- Day 08: Completed
-- Day 09: Trigonometry for Robot Motion — Completed
-- Day 10: Coordinate Geometry — Completed
-- Day 11: Vectors and Vector Operations — Completed
-- Day 12: Vector Applications — Completed
-- Progress: 12/210 days completed
-- Remaining: 198 days
 
 
 ## Day 09 - Trigonometry for Robot Motion
@@ -660,7 +625,6 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 Note: All Day 09 robot movements are mathematical simulations. No physical robot hardware is controlled.
 
 
-
 ## Day 10 - Coordinate Geometry
 
 **Status: Completed**
@@ -721,60 +685,119 @@ Note: All Day 09 robot movements are mathematical simulations. No physical robot
 
 Note: All Day 10 coordinate, distance, line, plane and robot navigation exercises are mathematical simulations. No physical robot hardware is controlled.
 
-<!-- CURRENT_COURSE_PROGRESS_START -->
-## Current Course Progress
-
-| Status | Progress |
-|---|---|
-| Completed Days | Day 1 to Day 12 |
-| Total Roadmap | 210 Days |
-| Completed | 12 Days |
-| Remaining | 198 Days |
-| Current Day | Day 13 |
-
-**Learning Log:**
-- Day 01: Completed
-- Day 02: Completed
-- Day 03: Completed
-- Day 04: Completed
-- Day 05: Completed
-- Day 06: Completed
-- Day 07: Completed
-- Day 08: Completed
-- Day 09: Trigonometry for Robot Motion – Completed and pushed to GitHub
-- Day 10: Coordinate Geometry – Completed
-- Day 11: Vectors and Vector Operations – Completed
-- Day 12: Vector Applications – Completed
-
-**Next: Day 13 – Linear Algebra Foundations**
-<!-- CURRENT_COURSE_PROGRESS_END -->
-
 <!-- DAY11_PROGRESS_START -->
 ## Day 11 — Vectors and Vector Operations
 
-**Status:** Completed — all seven practical scripts passed their checks.
+**Status:** Completed — seven Python practical files are included in `Day-11/`.
 
-**Topics:** Components, magnitude, addition, subtraction, dot product,
-cross product, robot velocity, force, acceleration and torque.
+### Topics
+- 2D/3D vector components and magnitude
+- Vector addition and subtraction
+- Dot product and angle between vectors
+- Cross product, right-hand rule and torque
+- Robot velocity, net force and acceleration
 
-**Practical folder:** `Day-11/`
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `vector_components_day11.py` | Convert magnitude and angle into X/Y components |
+| `vector_magnitude_day11.py` | Calculate 2D and 3D vector magnitude |
+| `vector_addition_day11.py` | Add 2D and 3D vectors |
+| `vector_subtraction_day11.py` | Calculate relative and difference vectors |
+| `dot_product_day11.py` | Calculate dot product and angle |
+| `cross_product_day11.py` | Calculate 3D cross product and torque |
+| `robot_velocity_force_day11.py` | Simulate resultant velocity, net force and acceleration |
+
+### Key Examples
+- Components example: 12 m at 60° gives X=6.000 and Y=10.392.
+- Magnitude: (3, 4) = 5; (3, 4, 12) = 13.
+- Addition: (2, 3) + (4, 1) = (6, 4).
+- Relative target vector: target (7, 7) minus robot (2, 3) = (5, 4).
+- Dot product: (2, 3) · (4, 1) = 11.
+- Cross product: X-axis × Y-axis = positive Z-axis.
+- Velocity example: resultant (2, 2) m/s; speed ≈ 2.828 m/s.
+- Force example: net force (6, 8) N; at 2 kg, acceleration = (3, 4) m/s².
 
 **Revision test:** 9/10.
 
-**Next:** Day 12 — Vector Applications.
+**Run all Day 11 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-11/*_day11.py; do python3 "$file"; done
+```
+
+**Verification note:** The practical files include numerical examples and assertion checks where applicable. No separate Day-11 README is maintained; this root README is the project documentation.
 <!-- DAY11_PROGRESS_END -->
 
 <!-- DAY12_PROGRESS_START -->
 ## Day 12 — Vector Applications
 
-**Status:** Completed — five Python practicals passed numerical assertions.
+**Status:** Completed — all five practical scripts executed successfully and the Python compile check passed.
 
-**Topics:** Unit-vector normalization, scalar and vector projection, relative
-target/obstacle vectors, orthonormal coordinate basis and robot navigation vectors.
+### Topics
+- Unit-vector normalization
+- Scalar and vector projection
+- Relative target and obstacle vectors
+- Orthonormal coordinate basis
+- Robot navigation vectors
 
-**Practical folder:** `Day-12/`
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `vector_normalization_day12.py` | Normalize 2D/3D vectors and handle the zero vector |
+| `vector_projection_day12.py` | Calculate scalar and vector projections |
+| `relative_vectors_day12.py` | Calculate target and obstacle vectors relative to the robot |
+| `coordinate_basis_day12.py` | Convert coordinates between world and robot bases |
+| `robot_navigation_vectors_day12.py` | Combine vector applications in a navigation simulation |
 
-**Evidence:** Five Python practical scripts with assertion-based checks.
+### Verified Practical Results
+- Normalize (3, 4) → (0.600, 0.800), with unit magnitude 1.
+- Normalize (2, -2, 1) → approximately (0.667, -0.667, 0.333).
+- Project (4, 3) onto X → (4, 0); onto Y → (0, 3).
+- Project (3, 4) onto direction (1, 1) → (3.5, 3.5).
+- Robot (2, 3), target (7, 7): relative vector (5, 4), distance 6.403.
+- Robot (2, 3), obstacle (5, 4): relative vector (3, 1), distance 3.162.
+- World vector (3, 2) in the 90°-rotated robot basis → (2, -3); reconstruction returns (3, 2).
+- Navigation simulator: target vector (6, 4), distance 7.211, unit direction ≈ (0.832, 0.555).
+- Navigation simulator obstacle vector (3, 1), distance 3.162.
+- Velocity projection along target direction ≈ (1.385, 0.923).
 
-**Next:** Day 13 — Linear Algebra Foundations.
+**Revision test:** 10/10.
+
+**Run all Day 12 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-12/*_day12.py; do python3 "$file"; done
+```
+
+**Verification:** All five scripts ran, numerical assertions passed, and `python3 -m compileall -q Day-12` succeeded. The exercises are software simulations; no physical robot hardware is controlled.
 <!-- DAY12_PROGRESS_END -->
+
+<!-- CURRENT_COURSE_PROGRESS_START -->
+## Current Course Progress
+
+| Progress Metric | Value |
+|---|---|
+| Total Roadmap | 210 study days |
+| Completed Study Days | 12 / 210 |
+| Remaining Study Days | 198 |
+| Core Days Completed | 12 / 180 |
+| Core Days Remaining | 168 |
+| Current Day | Day 13 |
+
+**Learning Log:**
+- Day 01: Robotics Fundamentals and Sensing — Completed
+- Day 02: Computer Vision and Perception — Completed
+- Day 03: Decision Making and Control — Completed
+- Day 04: Kinematics and Odometry — Completed
+- Day 05: Vectors and Scalars — Completed
+- Day 06: Matrices and Coordinate Transformations — Completed
+- Day 07: 3D Geometry and Homogeneous Transformations — Completed
+- Day 08: Angles and Trigonometry — Completed
+- Day 09: Trigonometry for Robot Motion — Completed
+- Day 10: Coordinate Geometry — Completed
+- Day 11: Vectors and Vector Operations — Completed
+- Day 12: Vector Applications — Completed
+
+**Next: Day 13 — Linear Algebra Foundations**
+<!-- CURRENT_COURSE_PROGRESS_END -->
