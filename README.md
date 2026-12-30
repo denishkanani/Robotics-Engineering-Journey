@@ -29,6 +29,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 09 | Trigonometry for robot motion: bearing, projection, triangle solving, angular wraparound; heading and travel distance to x-y displacement | [Day-09](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-09) |
 | Day 10 | Coordinate geometry: 2D/3D points, distance, midpoint, slope, lines, planes and robot-to-target geometry | [Day-10](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-10) |
 | Day 11 | Vectors and vector operations: components, magnitude, addition, subtraction, dot and cross products | [Day-11](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-11) |
+| Day 12 | Vector applications: normalization, projection, relative vectors and coordinate basis | [Day-12](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-12) |
 
 ## Scope
 
@@ -543,10 +544,11 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 | Day 09 | Trigonometry for Robot Motion | Completed |
 | Day 10 | Coordinate Geometry | Completed |
 | Day 11 | Vectors and Vector Operations | Completed |
+| Day 12 | Vector Applications | Completed |
 
-**Total Core Study Days Completed: 11 / 180**
+**Total Core Study Days Completed: 12 / 180**
 
-**Core Study Days Remaining: 169**
+**Core Study Days Remaining: 168**
 
 ## Day 08 – Trigonometry for Robotics
 
@@ -589,8 +591,9 @@ Note: All Day 07 transformations and robot movements are mathematical simulation
 - Day 09: Trigonometry for Robot Motion — Completed
 - Day 10: Coordinate Geometry — Completed
 - Day 11: Vectors and Vector Operations — Completed
-- Progress: 11/210 days completed
-- Remaining: 199 days
+- Day 12: Vector Applications — Completed
+- Progress: 12/210 days completed
+- Remaining: 198 days
 
 
 ## Day 09 - Trigonometry for Robot Motion
@@ -723,11 +726,11 @@ Note: All Day 10 coordinate, distance, line, plane and robot navigation exercise
 
 | Status | Progress |
 |---|---|
-| Completed Days | Day 1 to Day 11 |
+| Completed Days | Day 1 to Day 12 |
 | Total Roadmap | 210 Days |
-| Completed | 11 Days |
-| Remaining | 199 Days |
-| Current Day | Day 12 |
+| Completed | 12 Days |
+| Remaining | 198 Days |
+| Current Day | Day 13 |
 
 **Learning Log:**
 - Day 01: Completed
@@ -741,8 +744,9 @@ Note: All Day 10 coordinate, distance, line, plane and robot navigation exercise
 - Day 09: Trigonometry for Robot Motion – Completed and pushed to GitHub
 - Day 10: Coordinate Geometry – Completed
 - Day 11: Vectors and Vector Operations – Completed
+- Day 12: Vector Applications – Completed
 
-**Next: Day 12 – Vector Applications**
+**Next: Day 13 – Linear Algebra Foundations**
 <!-- CURRENT_COURSE_PROGRESS_END -->
 
 <!-- DAY11_PROGRESS_START -->
@@ -759,3 +763,18 @@ cross product, robot velocity, force, acceleration and torque.
 
 **Next:** Day 12 — Vector Applications.
 <!-- DAY11_PROGRESS_END -->
+
+<!-- DAY12_PROGRESS_START -->
+## Day 12 — Vector Applications
+
+**Status:** Completed — five Python practicals passed numerical assertions.
+
+**Topics:** Unit-vector normalization, scalar and vector projection, relative
+target/obstacle vectors, orthonormal coordinate basis and robot navigation vectors.
+
+**Practical folder:** `Day-12/`
+
+**Evidence:** Five Python practical scripts with assertion-based checks.
+
+**Next:** Day 13 — Linear Algebra Foundations.
+<!-- DAY12_PROGRESS_END -->
