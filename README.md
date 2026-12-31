@@ -1134,3 +1134,166 @@ for file in Day-19/*_day19.py; do python3 "$file"; done
 
 **Next: Day 20 — Math Integration Project: Robot Geometry Toolkit**
 <!-- CURRENT_COURSE_PROGRESS_END -->
+
+<!-- PART_01_PROGRESS_START -->
+## Part 01 — Fundamentals and Mathematics
+
+**Status: COMPLETED — 20/20 study days.**
+
+This part builds the mathematics, geometry, sensing, perception, control and foundational robotics skills needed for later robotics modules.
+
+### Day-wise learning log
+
+| Day | Topic | Status |
+|---|---|---|
+| Day-01 | Robotics Fundamentals and Sensing | Completed |
+| Day-02 | Computer Vision and Robot Perception | Completed |
+| Day-03 | Decision Making and Robot Control | Completed |
+| Day-04 | Robot Kinematics and Odometry | Completed |
+| Day-05 | Vector Fundamentals and Motion | Completed |
+| Day-06 | Matrices and 2D Coordinate Transformations | Completed |
+| Day-07 | 3D Coordinate Systems and Transformations | Completed |
+| Day-08 | Trigonometry and Robot Heading | Completed |
+| Day-09 | Angles, Bearings and Navigation | Completed |
+| Day-10 | Coordinate Geometry: Distance, Slope, Lines and Planes | Completed |
+| Day-11 | Vector Operations: Dot Product and Cross Product | Completed |
+| Day-12 | Vector Basis, Normalization and Projection | Completed |
+| Day-13 | Matrix Operations and Multiplication | Completed |
+| Day-14 | Rotation, Scaling and Homogeneous Transformations | Completed |
+| Day-15 | Coordinate Frames, 3D Rotations and Quaternions | Completed |
+| Day-16 | Rigid 3D Transformations and Frame Composition | Completed |
+| Day-17 | Calculus for Robotics | Completed |
+| Day-18 | Probability and Statistics for Robotics | Completed |
+| Day-19 | Optimization Foundations and Sensor Calibration | Completed |
+| Day-20 | Robot Geometry Toolkit: Integrated 2D/3D Geometry | Completed |
+
+### Practical Python files
+
+**Day-01**
+- `kalman_filter.py`, `robot_day1.py`, `sensor_advanced.py`, `sensor_demo.py`, `sensor_fusion.py`
+**Day-02**
+- `color_detection_day2.py`, `color_spaces_day2.py`, `contours_day2.py`, `object_tracking_day2.py`,
+  `perception_day2.py`, `robot_perception_day2.py`, `video_frames_day2.py`, `yolo_detection_day2.py`
+**Day-03**
+- `autonomous_robot_day3.py`, `decision_logic_advanced_day3.py`, `decision_logic_day3.py`,
+  `motor_control_day3.py`, `obstacle_avoidance_day3.py`, `open_closed_loop_day3.py`,
+  `p_controller_day3.py`, `robot_fsm_day3.py`
+**Day-04**
+- `coordinate_system_day4.py`, `differential_drive_kinematics_day4.py`,
+  `kinematics_mini_project_day4.py`, `odometry_day4.py`, `robot_2d_movement_day4.py`,
+  `robot_pose_day4.py`, `wheel_rpm_day4.py`
+**Day-05**
+- `position_distance_day5.py`, `vector_addition_day5.py`, `vector_components_day5.py`,
+  `vector_magnitude_direction_day5.py`, `vector_motion_project_day5.py`, `vectors_intro_day5.py`
+**Day-06**
+- `coordinate_transform_day6.py`, `identity_inverse_day6.py`, `matrix_add_subtract_day6.py`,
+  `matrix_fundamentals_day6.py`, `matrix_multiplication_day6.py`,
+  `robot_transformation_project_day6.py`, `rotation_matrix_day6.py`
+**Day-07**
+- `combined_rotation_day7.py`, `coordinate_system_3d_day7.py`, `homogeneous_transform_3d_day7.py`,
+  `homogeneous_translation_day7.py`, `rotation_3d_day7.py`, `translation_3d_day7.py`,
+  `vector_magnitude_3d_day7.py`, `vectors_3d_day7.py`
+**Day-08**
+- `angle_conversion_day8.py`, `atan2_direction_day8.py`, `right_triangle_day8.py`,
+  `robot_direction_simulator_day8.py`, `robot_heading_day8.py`, `robot_xy_components_day8.py`,
+  `trigonometry_day8.py`
+**Day-09**
+- `angular_wraparound_day9.py`, `bearing_intro_day9.py`, `multiple_movement_day9.py`,
+  `projection_day9.py`, `robot_motion_calculator_day9.py`, `target_navigation_day9.py`,
+  `triangle_solving_day9.py`
+**Day-10**
+- `coordinate_points_day10.py`, `distance_2d_day10.py`, `distance_3d_day10.py`,
+  `lines_planes_day10.py`, `midpoint_day10.py`, `robot_geometry_calculator_day10.py`,
+  `slope_day10.py`
+**Day-11**
+- `cross_product_day11.py`, `dot_product_day11.py`, `robot_velocity_force_day11.py`,
+  `vector_addition_day11.py`, `vector_components_day11.py`, `vector_magnitude_day11.py`,
+  `vector_subtraction_day11.py`
+**Day-12**
+- `coordinate_basis_day12.py`, `relative_vectors_day12.py`, `robot_navigation_vectors_day12.py`,
+  `vector_normalization_day12.py`, `vector_projection_day12.py`
+**Day-13**
+- `matrix_add_subtract_day13.py`, `matrix_dimensions_day13.py`, `matrix_multiplication_day13.py`,
+  `matrix_transpose_day13.py`, `robot_wheel_matrix_day13.py`, `scalar_vector_matrix_day13.py`
+**Day-14**
+- `homogeneous_transform_day14.py`, `matrix_identity_inverse_day14.py`,
+  `robot_world_transform_day14.py`, `rotation_matrix_day14.py`, `scaling_matrix_day14.py`,
+  `transformation_composition_day14.py`
+**Day-15**
+- `coordinate_frames_day15.py`, `quaternion_motivation_day15.py`, `rotation_x_day15.py`,
+  `rotation_y_day15.py`, `rotation_z_day15.py`, `rpy_rotation_day15.py`
+**Day-16**
+- `compose_transformations_day16.py`, `homogeneous_matrix_4x4_day16.py`,
+  `inverse_transform_day16.py`, `rigid_transform_3d_day16.py`,
+  `robot_3d_transform_project_day16.py`, `robot_frame_tree_day16.py`
+**Day-17**
+- `acceleration_day17.py`, `calculus_rates_day17.py`, `integration_distance_day17.py`,
+  `numerical_velocity_day17.py`, `robot_motion_calculus_project_day17.py`, `signed_motion_day17.py`
+**Day-18**
+- `bayes_sensor_day18.py`, `covariance_day18.py`, `mean_variance_day18.py`,
+  `probability_distributions_day18.py`, `robot_sensor_fusion_project_day18.py`,
+  `sensor_uncertainty_day18.py`
+**Day-19**
+- `constrained_optimization_day19.py`, `gradient_calculation_day19.py`, `gradient_descent_day19.py`,
+  `least_squares_line_fit_day19.py`, `optimization_cost_function_day19.py`,
+  `robot_sensor_calibration_project_day19.py`
+**Day-20**
+- `examples/__init__.py`, `examples/robot_pose_and_target.py`, `robot_geometry_toolkit/__init__.py`,
+  `robot_geometry_toolkit/angles.py`, `robot_geometry_toolkit/coordinates.py`,
+  `robot_geometry_toolkit/pose.py`, `robot_geometry_toolkit/rotations.py`,
+  `robot_geometry_toolkit/transforms.py`, `robot_geometry_toolkit/uncertainty.py`,
+  `robot_geometry_toolkit/vectors.py`, `tests/test_angles.py`, `tests/test_coordinates.py`,
+  `tests/test_pose.py`, `tests/test_transforms.py`, `tests/test_uncertainty.py`,
+  `tests/test_vectors.py`
+
+### Verified project results
+
+- **Day-04 Odometry:** final pose X=0.7629 m, Y=0.1361 m, heading=22.5°.
+- **Day-04 Kinematics mini project:** final pose X=2.0444 m, Y=-0.2489 m, heading=90°.
+- **Day-17 Calculus:** numerical acceleration=2 m/s²; trapezoidal integration=4.5 m.
+- **Day-18 Sensor fusion:** fused estimate=2.024 m, fused standard deviation=0.08944 m.
+- **Day-19 Sensor calibration:** calibrated reading for 4.2 m input=3.99436 m; RMSE=0.03595 m.
+- **Day-20 Geometry Toolkit:** target relative to robot=[3, 0], target distance=3.0 m, target bearing=0°.
+- **Day-20 3D transform:** tool-frame point was transformed to world coordinates and recovered correctly.
+- **Day-20 uncertainty:** fused sensor estimate=2.024 m.
+
+### Day-20 validation
+
+- Unit tests: **26/26 passed**.
+- Integrated example: **ALL INTEGRATED TOOLKIT CHECKS PASSED**.
+- Part-01 Python compile check: passed.
+- Day-20 quiz: **9/10**.
+
+### Environment setup
+
+Activate the project virtual environment from the repository root:
+
+```bash
+source Part-01-Fundamentals-and-Mathematics/Day-01/.venv/bin/activate
+```
+
+Verified environment: Python 3.14.4, NumPy 2.6.0, OpenCV 5.1.0.95.
+
+Run the Day-20 tests and integrated example:
+
+```bash
+cd Part-01-Fundamentals-and-Mathematics/Day-20
+python -m unittest discover -s tests -v
+python -m examples.robot_pose_and_target
+```
+
+### Quiz scores recorded
+
+| Day | Score |
+|---|---:|
+| Day-13 | 9/10 |
+| Day-14 | 9/10 |
+| Day-15 | 8/10 |
+| Day-16 | 10/10 |
+| Day-17 | 8/10 |
+| Day-18 | 10/10 |
+| Day-19 | 10/10 |
+| Day-20 | 9/10 |
+
+**Next milestone:** Cumulative revision of Days 01–20, followed by Part 02.
+<!-- PART_01_PROGRESS_END -->
