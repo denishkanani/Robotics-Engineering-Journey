@@ -34,6 +34,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 14 | Matrix transformations: identity, inverse, transpose, rotation, scaling and homogeneous coordinates | [Day-14](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-14) |
 | Day 15 | 3D geometry and rotations: coordinate frames, X/Y/Z rotations, roll-pitch-yaw and quaternion motivation | [Day-15](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-15) |
 | Day 16 | Homogeneous transformations: 4×4 transforms, composition, inverse transforms and coordinate frame trees | [Day-16](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-16) |
+| Day 17 | Calculus for robotics: derivatives, rates, numerical differentiation, integrals and numerical integration | [Day-17](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-17) |
 
 ## Scope
 
@@ -960,17 +961,63 @@ for file in Day-16/*_day16.py; do python3 "$file"; done
 **Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-16` succeeded. The robot and camera frame calculations are software simulations; no physical robot hardware is controlled.
 <!-- DAY16_PROGRESS_END -->
 
+<!-- DAY17_PROGRESS_START -->
+## Day 17 — Calculus for Robotics
+
+**Status:** Completed — all six Python practicals passed numerical assertions and the compile check succeeded.
+
+### Topics
+- Rates of change and average velocity
+- Derivatives of position and velocity
+- Numerical differentiation: forward differences and central differences
+- Numerical acceleration from sampled velocity
+- Integration of velocity to estimate displacement
+- Numerical integration using the trapezoidal rule
+- Distance versus signed displacement
+- 2D robot motion analysis from sampled positions
+
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `calculus_rates_day17.py` | Compare analytical and numerical derivatives |
+| `numerical_velocity_day17.py` | Estimate velocity from sampled positions |
+| `acceleration_day17.py` | Estimate acceleration from velocity samples |
+| `integration_distance_day17.py` | Compare rectangle and trapezoidal integration |
+| `signed_motion_day17.py` | Compare total distance and signed displacement |
+| `robot_motion_calculus_project_day17.py` | Estimate 2D velocity, acceleration and cumulative path distance |
+
+### Verified Practical Results
+- For x(t) = t², average velocity from t=1 to t=3 is 4 m/s; numerical derivative at t=2 is approximately 4 m/s; acceleration is 2 m/s².
+- Sampled positions produced forward interval velocities [0.5, 1.5, 2.5, 3.5] m/s.
+- Constant acceleration example estimated 2 m/s² at every sample.
+- Trapezoidal integration of velocity [0, 1, 2, 3] m/s over one-second intervals estimated 4.5 m.
+- Signed-motion example produced 0 m displacement and 6 m total distance.
+- 2D robot simulation estimated X acceleration 1 m/s² and Y acceleration 0.5 m/s²; cumulative path distance was approximately 8.9443 m.
+
+**Revision test:** 8/10.
+
+**Environment:** NumPy 2.5.5.
+
+**Run all Day 17 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-17/*_day17.py; do python3 "$file"; done
+```
+
+**Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-17` succeeded. The motion and sensor calculations are software simulations; no physical robot hardware is controlled.
+<!-- DAY17_PROGRESS_END -->
+
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Progress Metric | Value |
 |---|---|
 | Total Roadmap | 210 study days |
-| Completed Study Days | 16 / 210 |
-| Remaining Study Days | 194 |
-| Core Days Completed | 16 / 180 |
-| Core Days Remaining | 164 |
-| Current Day | Day 17 |
+| Completed Study Days | 17 / 210 |
+| Remaining Study Days | 193 |
+| Core Days Completed | 17 / 180 |
+| Core Days Remaining | 163 |
+| Current Day | Day 18 |
 
 **Learning Log:**
 - Day 01: Robotics Fundamentals and Sensing — Completed
@@ -989,6 +1036,7 @@ for file in Day-16/*_day16.py; do python3 "$file"; done
 - Day 14: Matrix Transformations — Completed
 - Day 15: 3D Geometry and Rotations — Completed
 - Day 16: Homogeneous Transformations — Completed
+- Day 17: Calculus for Robotics — Completed
 
-**Next: Day 17 — Calculus for Robotics**
+**Next: Day 18 — Probability and Statistics**
 <!-- CURRENT_COURSE_PROGRESS_END -->
