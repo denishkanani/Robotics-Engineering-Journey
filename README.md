@@ -33,6 +33,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 13 | Linear algebra: scalars, vectors, matrices, dimensions, matrix operations and NumPy robotics calculations | [Day-13](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-13) |
 | Day 14 | Matrix transformations: identity, inverse, transpose, rotation, scaling and homogeneous coordinates | [Day-14](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-14) |
 | Day 15 | 3D geometry and rotations: coordinate frames, X/Y/Z rotations, roll-pitch-yaw and quaternion motivation | [Day-15](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-15) |
+| Day 16 | Homogeneous transformations: 4×4 transforms, composition, inverse transforms and coordinate frame trees | [Day-16](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-16) |
 
 ## Scope
 
@@ -913,17 +914,63 @@ for file in Day-15/*_day15.py; do python3 "$file"; done
 **Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-15` succeeded. These are software-based geometry and orientation simulations; no physical robot hardware is controlled.
 <!-- DAY15_PROGRESS_END -->
 
+<!-- DAY16_PROGRESS_START -->
+## Day 16 — Homogeneous Transformations
+
+**Status:** Completed — all six Python practicals passed numerical assertions and the compile check succeeded.
+
+### Topics
+- 4×4 homogeneous transformation matrices
+- Combining 3D rotation and translation
+- Rigid transformations
+- Transformation composition with column-vector convention
+- Inverse rigid transformations
+- Robot coordinate frame trees: World, Base, Arm, Tool and Camera
+- Multi-point transformations and recovery into the source frame
+
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `homogeneous_matrix_4x4_day16.py` | Build and apply a 4×4 homogeneous transform |
+| `rigid_transform_3d_day16.py` | Combine 3D rotation and translation |
+| `compose_transformations_day16.py` | Compose World-to-Base and Base-to-Tool transforms |
+| `inverse_transform_day16.py` | Recover robot-frame points using an inverse transform |
+| `robot_frame_tree_day16.py` | Compose World, Base, Arm and Tool frames |
+| `robot_3d_transform_project_day16.py` | Transform multiple camera points through a 3D robot frame chain |
+
+### Verified Practical Results
+- 4×4 transformation maps point (1, 0, 2, 1) to (2, 0, 2.5, 1).
+- A combined 3D rigid transform successfully recovers its original point after inverse transformation.
+- Composed World-to-Base and Base-to-Tool transformations match the step-by-step result.
+- Inverse rigid transform multiplied by the original transform gives the 4×4 identity matrix.
+- Frame tree Tool origin in World coordinates: (-1, 0, 3).
+- Tool X-axis point in World coordinates: (-1, 1, 3).
+- Camera points transformed into World coordinates and recovered back into Camera coordinates successfully.
+
+**Revision test:** 10/10.
+
+**Environment:** NumPy 2.5.5.
+
+**Run all Day 16 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-16/*_day16.py; do python3 "$file"; done
+```
+
+**Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-16` succeeded. The robot and camera frame calculations are software simulations; no physical robot hardware is controlled.
+<!-- DAY16_PROGRESS_END -->
+
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Progress Metric | Value |
 |---|---|
 | Total Roadmap | 210 study days |
-| Completed Study Days | 15 / 210 |
-| Remaining Study Days | 195 |
-| Core Days Completed | 15 / 180 |
-| Core Days Remaining | 165 |
-| Current Day | Day 16 |
+| Completed Study Days | 16 / 210 |
+| Remaining Study Days | 194 |
+| Core Days Completed | 16 / 180 |
+| Core Days Remaining | 164 |
+| Current Day | Day 17 |
 
 **Learning Log:**
 - Day 01: Robotics Fundamentals and Sensing — Completed
@@ -941,6 +988,7 @@ for file in Day-15/*_day15.py; do python3 "$file"; done
 - Day 13: Linear Algebra Foundations — Completed
 - Day 14: Matrix Transformations — Completed
 - Day 15: 3D Geometry and Rotations — Completed
+- Day 16: Homogeneous Transformations — Completed
 
-**Next: Day 16 — Homogeneous Transformations**
+**Next: Day 17 — Calculus for Robotics**
 <!-- CURRENT_COURSE_PROGRESS_END -->
