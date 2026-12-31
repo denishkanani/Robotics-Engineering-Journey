@@ -31,6 +31,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 11 | Vectors and vector operations: components, magnitude, addition, subtraction, dot and cross products | [Day-11](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-11) |
 | Day 12 | Vector applications: normalization, projection, relative vectors and coordinate basis | [Day-12](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-12) |
 | Day 13 | Linear algebra: scalars, vectors, matrices, dimensions, matrix operations and NumPy robotics calculations | [Day-13](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-13) |
+| Day 14 | Matrix transformations: identity, inverse, transpose, rotation, scaling and homogeneous coordinates | [Day-14](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-14) |
 
 ## Scope
 
@@ -820,17 +821,62 @@ for file in Day-13/*_day13.py; do python3 "$file"; done
 **Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-13` succeeded. The robot calculations are software simulations; no physical robot hardware is controlled.
 <!-- DAY13_PROGRESS_END -->
 
+<!-- DAY14_PROGRESS_START -->
+## Day 14 — Matrix Transformations
+
+**Status:** Completed — all six Python practicals passed numerical assertions and the compile check succeeded.
+
+### Topics
+- Identity matrix and its role in preserving matrices
+- Matrix transpose and inverse
+- 2D rotation matrix and rotation properties
+- Scaling matrix
+- Homogeneous coordinates and 2D rigid transformations
+- Robot-frame to world-frame transformations
+- Transformation composition and order of operations
+
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `matrix_identity_inverse_day14.py` | Demonstrate identity, transpose and inverse |
+| `rotation_matrix_day14.py` | Rotate a 2D point using a rotation matrix |
+| `scaling_matrix_day14.py` | Scale and recover a 2D point |
+| `homogeneous_transform_day14.py` | Apply rotation and translation in one transform |
+| `robot_world_transform_day14.py` | Transform multiple robot-frame points into world coordinates |
+| `transformation_composition_day14.py` | Compare transformation composition orders |
+
+### Verified Practical Results
+- Matrix multiplied by identity remains unchanged; multiplying a matrix by its inverse gives identity within floating-point tolerance.
+- A 90° counter-clockwise rotation maps (3, 0) to approximately (0, 3).
+- Scaling (3, 4) by factors (2, 0.5) gives (6, 2).
+- Robot at (2, 1), heading 90°, transforms local point (3, 0) to world point (2, 4).
+- Applying the inverse transform recovers the original robot-frame points.
+- Rotate-then-translate gives (2, 4), while translate-then-rotate gives (-1, 5), demonstrating that transformation order matters.
+
+**Revision test:** 9/10.
+
+**Environment:** NumPy 2.5.5.
+
+**Run all Day 14 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-14/*_day14.py; do python3 "$file"; done
+```
+
+**Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-14` succeeded. The robot transformations are software simulations; no physical robot hardware is controlled.
+<!-- DAY14_PROGRESS_END -->
+
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Progress Metric | Value |
 |---|---|
 | Total Roadmap | 210 study days |
-| Completed Study Days | 13 / 210 |
-| Remaining Study Days | 197 |
-| Core Days Completed | 13 / 180 |
-| Core Days Remaining | 167 |
-| Current Day | Day 14 |
+| Completed Study Days | 14 / 210 |
+| Remaining Study Days | 196 |
+| Core Days Completed | 14 / 180 |
+| Core Days Remaining | 166 |
+| Current Day | Day 15 |
 
 **Learning Log:**
 - Day 01: Robotics Fundamentals and Sensing — Completed
@@ -846,6 +892,7 @@ for file in Day-13/*_day13.py; do python3 "$file"; done
 - Day 11: Vectors and Vector Operations — Completed
 - Day 12: Vector Applications — Completed
 - Day 13: Linear Algebra Foundations — Completed
+- Day 14: Matrix Transformations — Completed
 
-**Next: Day 14 — Matrix Transformations**
+**Next: Day 15 — 3D Geometry and Rotations**
 <!-- CURRENT_COURSE_PROGRESS_END -->
