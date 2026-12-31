@@ -32,6 +32,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 12 | Vector applications: normalization, projection, relative vectors and coordinate basis | [Day-12](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-12) |
 | Day 13 | Linear algebra: scalars, vectors, matrices, dimensions, matrix operations and NumPy robotics calculations | [Day-13](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-13) |
 | Day 14 | Matrix transformations: identity, inverse, transpose, rotation, scaling and homogeneous coordinates | [Day-14](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-14) |
+| Day 15 | 3D geometry and rotations: coordinate frames, X/Y/Z rotations, roll-pitch-yaw and quaternion motivation | [Day-15](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-15) |
 
 ## Scope
 
@@ -866,17 +867,63 @@ for file in Day-14/*_day14.py; do python3 "$file"; done
 **Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-14` succeeded. The robot transformations are software simulations; no physical robot hardware is controlled.
 <!-- DAY14_PROGRESS_END -->
 
+<!-- DAY15_PROGRESS_START -->
+## Day 15 — 3D Geometry and Rotations
+
+**Status:** Completed — all six Python practicals passed numerical assertions and the compile check succeeded.
+
+### Topics
+- 3D coordinate frames and X/Y/Z basis axes
+- Right-hand rule for positive rotation
+- Rotation matrices about X, Y and Z axes
+- Roll, Pitch and Yaw orientation
+- Combined RPY rotation using the adopted convention `Rz @ Ry @ Rx`
+- Quaternion representation `[w, x, y, z]` and conversion to a rotation matrix
+- Rotation matrix properties: orthogonality and determinant 1
+
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `coordinate_frames_day15.py` | Demonstrate 3D axes, basis vectors and point magnitude |
+| `rotation_x_day15.py` | Rotate a 3D point around the X-axis |
+| `rotation_y_day15.py` | Rotate a 3D point around the Y-axis |
+| `rotation_z_day15.py` | Rotate a 3D point around the Z-axis |
+| `rpy_rotation_day15.py` | Apply combined Roll-Pitch-Yaw rotations |
+| `quaternion_motivation_day15.py` | Build a unit quaternion and convert it to a rotation matrix |
+
+### Verified Practical Results
+- Point (1, 2, 3) magnitude: approximately 3.7417.
+- X-axis 90° rotation: (1, 2, 3) → (1, -3, 2).
+- Y-axis 90° rotation: (1, 2, 3) → (3, 2, -1).
+- Z-axis 90° rotation: (1, 2, 3) → (-2, 1, 3).
+- Combined 90° roll, pitch and yaw under the adopted convention maps (1, 2, 3) to (3, 2, -1); applying the inverse recovers the original point.
+- 90° Z-axis quaternion: approximately [0.7071, 0, 0, 0.7071]; its rotation matrix maps (1, 0, 0) to (0, 1, 0).
+- Rotation matrices passed orthogonality and determinant checks.
+
+**Revision test:** 8/10.
+
+**Environment:** NumPy 2.5.5.
+
+**Run all Day 15 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-15/*_day15.py; do python3 "$file"; done
+```
+
+**Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-15` succeeded. These are software-based geometry and orientation simulations; no physical robot hardware is controlled.
+<!-- DAY15_PROGRESS_END -->
+
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Progress Metric | Value |
 |---|---|
 | Total Roadmap | 210 study days |
-| Completed Study Days | 14 / 210 |
-| Remaining Study Days | 196 |
-| Core Days Completed | 14 / 180 |
-| Core Days Remaining | 166 |
-| Current Day | Day 15 |
+| Completed Study Days | 15 / 210 |
+| Remaining Study Days | 195 |
+| Core Days Completed | 15 / 180 |
+| Core Days Remaining | 165 |
+| Current Day | Day 16 |
 
 **Learning Log:**
 - Day 01: Robotics Fundamentals and Sensing — Completed
@@ -893,6 +940,7 @@ for file in Day-14/*_day14.py; do python3 "$file"; done
 - Day 12: Vector Applications — Completed
 - Day 13: Linear Algebra Foundations — Completed
 - Day 14: Matrix Transformations — Completed
+- Day 15: 3D Geometry and Rotations — Completed
 
-**Next: Day 15 — 3D Geometry and Rotations**
+**Next: Day 16 — Homogeneous Transformations**
 <!-- CURRENT_COURSE_PROGRESS_END -->
