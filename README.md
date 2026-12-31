@@ -30,6 +30,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 10 | Coordinate geometry: 2D/3D points, distance, midpoint, slope, lines, planes and robot-to-target geometry | [Day-10](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-10) |
 | Day 11 | Vectors and vector operations: components, magnitude, addition, subtraction, dot and cross products | [Day-11](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-11) |
 | Day 12 | Vector applications: normalization, projection, relative vectors and coordinate basis | [Day-12](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-12) |
+| Day 13 | Linear algebra: scalars, vectors, matrices, dimensions, matrix operations and NumPy robotics calculations | [Day-13](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-13) |
 
 ## Scope
 
@@ -773,17 +774,63 @@ for file in Day-12/*_day12.py; do python3 "$file"; done
 **Verification:** All five scripts ran, numerical assertions passed, and `python3 -m compileall -q Day-12` succeeded. The exercises are software simulations; no physical robot hardware is controlled.
 <!-- DAY12_PROGRESS_END -->
 
+<!-- DAY13_PROGRESS_START -->
+## Day 13 — Linear Algebra Foundations
+
+**Status:** Completed — all six Python practicals passed their numerical assertions and the compile check succeeded.
+
+### Topics
+- Scalars, vectors and matrices
+- NumPy arrays, dimensions, rows, columns and indexing
+- Matrix addition, subtraction and scalar multiplication
+- Element-wise multiplication versus matrix multiplication
+- Matrix transpose, row sums and column sums
+- Differential-drive robot wheel-speed calculations using matrices
+
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `scalar_vector_matrix_day13.py` | Demonstrate scalar, vector and matrix structures |
+| `matrix_dimensions_day13.py` | Inspect matrix shape, rows, columns and indexing |
+| `matrix_add_subtract_day13.py` | Perform matrix addition, subtraction and scalar multiplication |
+| `matrix_multiplication_day13.py` | Compare element-wise and matrix multiplication |
+| `matrix_transpose_day13.py` | Calculate transpose and row/column sums |
+| `robot_wheel_matrix_day13.py` | Convert differential-drive wheel speeds into robot velocity |
+
+### Verified Practical Results
+- Scalar shape: `()`, vector shape: `(2,)`, matrix shape: `(2, 3)`.
+- Position matrix shape: `(3, 2)`.
+- Matrix addition: `[[6, 8], [10, 12]]`.
+- Matrix subtraction: `[[-4, -4], [-4, -4]]`.
+- Matrix product of a `(2, 3)` and `(3, 2)` matrix: `[[58, 64], [139, 154]]`.
+- Transpose converts shape `(2, 3)` into `(3, 2)`.
+- Differential-drive example: forward velocity `0.500 m/s`; angular velocity approximately `0.667 rad/s`.
+- Equal wheel speeds produce approximately zero angular velocity.
+
+**Revision test:** 9/10.
+
+**Environment:** NumPy 2.5.5.
+
+**Run all Day 13 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-13/*_day13.py; do python3 "$file"; done
+```
+
+**Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-13` succeeded. The robot calculations are software simulations; no physical robot hardware is controlled.
+<!-- DAY13_PROGRESS_END -->
+
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Progress Metric | Value |
 |---|---|
 | Total Roadmap | 210 study days |
-| Completed Study Days | 12 / 210 |
-| Remaining Study Days | 198 |
-| Core Days Completed | 12 / 180 |
-| Core Days Remaining | 168 |
-| Current Day | Day 13 |
+| Completed Study Days | 13 / 210 |
+| Remaining Study Days | 197 |
+| Core Days Completed | 13 / 180 |
+| Core Days Remaining | 167 |
+| Current Day | Day 14 |
 
 **Learning Log:**
 - Day 01: Robotics Fundamentals and Sensing — Completed
@@ -798,6 +845,7 @@ for file in Day-12/*_day12.py; do python3 "$file"; done
 - Day 10: Coordinate Geometry — Completed
 - Day 11: Vectors and Vector Operations — Completed
 - Day 12: Vector Applications — Completed
+- Day 13: Linear Algebra Foundations — Completed
 
-**Next: Day 13 — Linear Algebra Foundations**
+**Next: Day 14 — Matrix Transformations**
 <!-- CURRENT_COURSE_PROGRESS_END -->
