@@ -36,6 +36,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 16 | Homogeneous transformations: 4×4 transforms, composition, inverse transforms and coordinate frame trees | [Day-16](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-16) |
 | Day 17 | Calculus for robotics: derivatives, rates, numerical differentiation, integrals and numerical integration | [Day-17](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-17) |
 | Day 18 | Probability and statistics: distributions, mean, variance, covariance, Bayes rule and sensor uncertainty | [Day-18](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-18) |
+| Day 19 | Optimization foundations: cost functions, gradients, gradient descent, least squares and constraints | [Day-19](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-19) |
 
 ## Scope
 
@@ -1053,17 +1054,62 @@ for file in Day-18/*_day18.py; do python3 "$file"; done
 **Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-18` succeeded. The sensor readings and fusion calculations are software simulations; no physical robot hardware is controlled.
 <!-- DAY18_PROGRESS_END -->
 
+<!-- DAY19_PROGRESS_START -->
+## Day 19 — Optimization Foundations
+
+**Status:** Completed — all six Python practicals passed numerical assertions and the compile check succeeded.
+
+### Topics
+- Optimization parameters, objective functions and cost functions
+- Mean Squared Error (MSE), Root Mean Squared Error (RMSE) and Mean Absolute Error (MAE)
+- Analytical and numerical gradients
+- Gradient descent and learning rate
+- Least-squares line fitting
+- Constraints and projected optimization
+- Robot sensor calibration using least squares
+
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `optimization_cost_function_day19.py` | Calculate errors, MSE, RMSE and MAE |
+| `gradient_calculation_day19.py` | Compare analytical and numerical partial derivatives |
+| `gradient_descent_day19.py` | Minimize a quadratic cost function iteratively |
+| `least_squares_line_fit_day19.py` | Fit a line to noisy measurements using NumPy least squares |
+| `constrained_optimization_day19.py` | Minimize cost while keeping a parameter within bounds |
+| `robot_sensor_calibration_project_day19.py` | Calibrate a simulated distance sensor using a least-squares model |
+
+### Verified Practical Results
+- Prediction example: MSE 0.1, RMSE approximately 0.3162 and MAE 0.3.
+- Analytical gradient [6, 4] matched the numerical finite-difference estimate.
+- Gradient descent moved parameter w from -4 toward 3; final w approximately 2.9999 and cost approximately 9.98×10⁻⁹.
+- Noisy line-fit example: slope approximately 1.9771, intercept approximately 1.0571 and MSE approximately 0.01848.
+- Constrained optimization of (x - 5)² under 0 ≤ x ≤ 3 returned x = 3, the best feasible solution.
+- Sensor calibration model: sensor reading ≈ 1.01393 × true distance + 0.15; a new reading of 4.20 m gave calibrated distance approximately 3.9944 m and RMSE approximately 0.03595 m.
+
+**Revision test:** 10/10.
+
+**Environment:** NumPy 2.5.5.
+
+**Run all Day 19 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-19/*_day19.py; do python3 "$file"; done
+```
+
+**Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-19` succeeded. The optimization and calibration data are software simulations; no physical robot hardware is controlled.
+<!-- DAY19_PROGRESS_END -->
+
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Progress Metric | Value |
 |---|---|
 | Total Roadmap | 210 study days |
-| Completed Study Days | 18 / 210 |
-| Remaining Study Days | 192 |
-| Core Days Completed | 18 / 180 |
-| Core Days Remaining | 162 |
-| Current Day | Day 19 |
+| Completed Study Days | 19 / 210 |
+| Remaining Study Days | 191 |
+| Core Days Completed | 19 / 180 |
+| Core Days Remaining | 161 |
+| Current Day | Day 20 |
 
 **Learning Log:**
 - Day 01: Robotics Fundamentals and Sensing — Completed
@@ -1084,6 +1130,7 @@ for file in Day-18/*_day18.py; do python3 "$file"; done
 - Day 16: Homogeneous Transformations — Completed
 - Day 17: Calculus for Robotics — Completed
 - Day 18: Probability and Statistics — Completed
+- Day 19: Optimization Foundations — Completed
 
-**Next: Day 19 — Optimization Foundations**
+**Next: Day 20 — Math Integration Project: Robot Geometry Toolkit**
 <!-- CURRENT_COURSE_PROGRESS_END -->
