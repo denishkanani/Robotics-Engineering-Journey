@@ -35,6 +35,7 @@ A practical, day-by-day learning repository documenting my journey towards AI Ro
 | Day 15 | 3D geometry and rotations: coordinate frames, X/Y/Z rotations, roll-pitch-yaw and quaternion motivation | [Day-15](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-15) |
 | Day 16 | Homogeneous transformations: 4×4 transforms, composition, inverse transforms and coordinate frame trees | [Day-16](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-16) |
 | Day 17 | Calculus for robotics: derivatives, rates, numerical differentiation, integrals and numerical integration | [Day-17](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-17) |
+| Day 18 | Probability and statistics: distributions, mean, variance, covariance, Bayes rule and sensor uncertainty | [Day-18](https://github.com/denishkanani/Robotics-Engineering-Journey/tree/main/Day-18) |
 
 ## Scope
 
@@ -1007,17 +1008,62 @@ for file in Day-17/*_day17.py; do python3 "$file"; done
 **Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-17` succeeded. The motion and sensor calculations are software simulations; no physical robot hardware is controlled.
 <!-- DAY17_PROGRESS_END -->
 
+<!-- DAY18_PROGRESS_START -->
+## Day 18 — Probability and Statistics
+
+**Status:** Completed — all six Python practicals passed numerical assertions and the compile check succeeded.
+
+### Topics
+- Discrete and continuous probability distributions
+- Normal and uniform distributions
+- Mean, population/sample variance and standard deviation
+- Covariance and correlation
+- Bayes rule and posterior probability updates
+- Sensor measurement uncertainty and confidence ranges
+- Inverse-variance weighted sensor fusion
+
+### Python Practicals
+| File | Purpose |
+|---|---|
+| `probability_distributions_day18.py` | Simulate normal and uniform distributions and inspect sigma ranges |
+| `mean_variance_day18.py` | Calculate mean, population/sample variance and standard deviation |
+| `covariance_day18.py` | Calculate covariance and correlation matrices |
+| `bayes_sensor_day18.py` | Update obstacle probability after sensor evidence |
+| `sensor_uncertainty_day18.py` | Estimate sensor mean, sample spread and standard error |
+| `robot_sensor_fusion_project_day18.py` | Fuse two independent sensor estimates using inverse-variance weights |
+
+### Verified Practical Results
+- Normal simulation: sample mean -0.0102 and standard deviation 1.0063; approximately 67.85%, 95.41% and 99.67% of samples fell within 1σ, 2σ and 3σ respectively.
+- Sensor readings [1.8, 2.0, 2.1, 1.9, 2.2] m: mean 2.0 m, population variance 0.02 m² and population standard deviation approximately 0.1414 m.
+- Paired data covariance: 5.0; correlation approximately 0.9901.
+- Bayes obstacle probability after an alert: approximately 33.33%; after no alert: approximately 1.37%.
+- Noisy distance sensor readings: mean 2.001 m; sample standard deviation approximately 0.0348 m.
+- Inverse-variance fusion of 2.04 m (σ=0.10 m) and 1.96 m (σ=0.20 m) produced 2.024 m with fused standard deviation approximately 0.0894 m, assuming independent unbiased measurements.
+
+**Revision test:** 10/10.
+
+**Environment:** NumPy 2.5.5.
+
+**Run all Day 18 practicals from the repository root:**
+```bash
+source Day-01/.venv/bin/activate
+for file in Day-18/*_day18.py; do python3 "$file"; done
+```
+
+**Verification:** All six scripts executed successfully, numerical assertions passed, and `python3 -m compileall -q Day-18` succeeded. The sensor readings and fusion calculations are software simulations; no physical robot hardware is controlled.
+<!-- DAY18_PROGRESS_END -->
+
 <!-- CURRENT_COURSE_PROGRESS_START -->
 ## Current Course Progress
 
 | Progress Metric | Value |
 |---|---|
 | Total Roadmap | 210 study days |
-| Completed Study Days | 17 / 210 |
-| Remaining Study Days | 193 |
-| Core Days Completed | 17 / 180 |
-| Core Days Remaining | 163 |
-| Current Day | Day 18 |
+| Completed Study Days | 18 / 210 |
+| Remaining Study Days | 192 |
+| Core Days Completed | 18 / 180 |
+| Core Days Remaining | 162 |
+| Current Day | Day 19 |
 
 **Learning Log:**
 - Day 01: Robotics Fundamentals and Sensing — Completed
@@ -1037,6 +1083,7 @@ for file in Day-17/*_day17.py; do python3 "$file"; done
 - Day 15: 3D Geometry and Rotations — Completed
 - Day 16: Homogeneous Transformations — Completed
 - Day 17: Calculus for Robotics — Completed
+- Day 18: Probability and Statistics — Completed
 
-**Next: Day 18 — Probability and Statistics**
+**Next: Day 19 — Optimization Foundations**
 <!-- CURRENT_COURSE_PROGRESS_END -->
